@@ -23,6 +23,8 @@ manifest:
       url-base: https://github.com/zephyrproject-rtos
     - name: babblesim
       url-base: https://github.com/BabbleSim
+    - name: modules-hal-nordic
+      url-base: https://github.com/Steedli/modules-hal-nordic.git    
 
   group-filter: [-babblesim, -optional]
 
@@ -192,8 +194,9 @@ manifest:
       path: modules/hal/microchip
       groups:
         - hal
-    - name: hal_nordic
-      revision: 8cdcc33c6e5c7618ca4e77ff19a0eab557cc4bd5
+    - name: my_hal_nordic
+      remote: modules-hal-nordic
+      revision: ff6a0e8e44a88ca2260707946e1ae175c015e3ad
       path: modules/hal/nordic
       groups:
         - hal
